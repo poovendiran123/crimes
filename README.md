@@ -3,6 +3,26 @@
 ## Overview
 
 Crime Analytics Dashboard is a web-based application developed using Python and Streamlit. It helps users analyze legal case datasets through interactive dashboards and visualizations.
+## 🏗️ System Architecture
+
+```mermaid
+flowchart TD
+    A["User"] --> B["Streamlit Web Application"]
+    B --> C["Upload CSV / Excel Dataset"]
+    C --> D["Pandas Data Processing"]
+    D --> E["Processed Crime Data"]
+    E --> F["Dashboard Overview"]
+    E --> G["Judgment Analysis"]
+    E --> H["Crime Section Analysis"]
+    E --> I["Year-wise Analysis"]
+    E --> J["Search Records"]
+    F --> K["Plotly Interactive Visualizations"]
+    G --> K
+    H --> K
+    I --> K
+    J --> L["Download Reports"]
+```
+
 
 ## Features
 
